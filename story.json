@@ -6,7 +6,7 @@
   "author": "Taza",
   "author_url": "https://taza.ae/",
   "source_url": "https://github.com/taza-ae/dubai-monthly-rent-payments",
-  "credit": "Taza (https://taza.ae/), “Dubai monthly rent payments. What does zero interest cost?” v1.0.0. Data from Dubai Land Department · Ejari and Monthly Rent Payment · Emirates NBD. https://github.com/taza-ae/dubai-monthly-rent-payments/releases/tag/v1.0.0",
+  "credit": "Taza (https://taza.ae/), “Dubai monthly rent payments. What does zero interest cost?” v1.0.0. Data from Dubai Land Department · Ejari and Monthly Rent Payment · Emirates NBD. https://doi.org/10.5281/zenodo.25669639",
   "provider": "Dubai Land Department · Ejari and Monthly Rent Payment · Emirates NBD",
   "license": "CC BY 4.0",
   "terms": "https://github.com/taza-ae/dubai-monthly-rent-payments/blob/main/NOTICE.md",
@@ -25,7 +25,7 @@
   "html": "<iframe title=\"Dubai monthly rent payments. What does zero interest cost?\" src=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-monthly-rent-payments/embed.html\" width=\"100%\" height=\"720\" loading=\"lazy\" style=\"border:0\"></iframe>",
   "inputs": "https://github.com/taza-ae/dubai-monthly-rent-payments/blob/main/METHOD.md",
   "headline": "On AED 90,000 of rent covered in full, Dubai Land Department’s calculator formula gives AED 1,755 in fees. Including the VAT on the bank fee specified by Emirates NBD brings the estimate to AED 1,800, before separate Ejari registration.",
-  "doi": null,
+  "doi": "https://doi.org/10.5281/zenodo.25669639",
   "interactive": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-monthly-rent-payments/explore.html",
   "notebook": "https://github.com/taza-ae/dubai-monthly-rent-payments/blob/main/study.ipynb",
   "supplementary_tables": [

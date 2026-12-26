@@ -13,7 +13,7 @@ Scenarios using historical new leases. The landlord must offer the option and th
 عند تقسيط إيجار قدره ٩٠ ألف درهم تبلغ الرسوم التقديرية ١٬٧٥٥ درهماً وفق معادلة دائرة الأراضي والأملاك، أو ١٬٨٠٠ درهم مع ضريبة القيمة المضافة على رسم البنك، قبل تسجيل إيجاري.
 
 ## Citation
-Taza (https://taza.ae/), “Dubai monthly rent payments. What does zero interest cost?” v1.0.0. Data from Dubai Land Department · Ejari and Monthly Rent Payment · Emirates NBD. https://github.com/taza-ae/dubai-monthly-rent-payments/releases/tag/v1.0.0
+Taza (https://taza.ae/), “Dubai monthly rent payments. What does zero interest cost?” v1.0.0. Data from Dubai Land Department · Ejari and Monthly Rent Payment · Emirates NBD. https://doi.org/10.5281/zenodo.25669639
 - [Full study](https://github.com/taza-ae/dubai-monthly-rent-payments)
 - [Method](https://github.com/taza-ae/dubai-monthly-rent-payments/blob/main/METHOD.md)
 - [Article and data rights](https://github.com/taza-ae/dubai-monthly-rent-payments/blob/main/NOTICE.md)
