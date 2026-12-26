@@ -126,7 +126,7 @@ Run `python3 build.py --check` from the extracted folder. [METHOD.md](METHOD.md)
 <iframe title="Dubai monthly rent payments. What does zero interest cost?" src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-monthly-rent-payments/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
 ```
 
-> Taza (https://taza.ae/), “Dubai monthly rent payments. What does zero interest cost?” v1.0.0. Data from Dubai Land Department · Ejari and Monthly Rent Payment · Emirates NBD. https://doi.org/10.5281/zenodo.25669639
+> Taza (https://taza.ae/), “Dubai monthly rent payments. What does zero interest cost?” v1.0.1. Data from Dubai Land Department · Ejari and Monthly Rent Payment · Emirates NBD. https://doi.org/10.5281/zenodo.25669639
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 

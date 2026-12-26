@@ -33,3 +33,9 @@ Run `python3 build.py --check` in the repository root with Python 3.9 or later a
 ## Attribution
 
 Source of the rent aggregates is [Taza](https://taza.ae/), dubai-rent-and-salary, calculated from Dubai Land Department records. Reuse these aggregates and original calculations under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with attribution and an indication of changes. Official descriptions and bank terms remain with their publishers. Taza’s scenarios carry no endorsement from them.
+
+## Calculator rounding
+
+Edition 1.0.1 keeps amounts as integer fractions until display. Both the selected row and the headline use the same calculation. A half fils rounds away from zero. For AED 90,000, a 0.2% discount, 50% coverage and the displayed 1.95% formula, the AED 180 discount minus AED 875.745 in fees produces a displayed saving of −AED 695.75. The downloadable study tables are unchanged.
+
+Run `node check-fees.cjs` with a current Node.js release to compare the calculator with an independent integer reference across 9,696 combinations of rent, discount, coverage, term and fee basis.

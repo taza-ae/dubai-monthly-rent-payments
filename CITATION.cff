@@ -6,7 +6,7 @@ abstract: "On AED 90,000 of rent covered in full, Dubai Land Department’s calc
 authors:
   - name: "Taza"
     website: "https://taza.ae/"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-27"
 repository-code: "https://github.com/taza-ae/dubai-monthly-rent-payments"
 url: "https://github.com/taza-ae/dubai-monthly-rent-payments"
