@@ -1,0 +1,33 @@
+{
+  "title": "Dubai monthly rent payments. What does zero interest cost?",
+  "description": "<p><strong>On AED 90,000 of rent covered in full, Dubai Land Department’s calculator formula gives AED 1,755 in fees. Including the VAT on the bank fee specified by Emirates NBD brings the estimate to AED 1,800, before separate Ejari registration.</strong></p><p>Against AED 90,000 without payment fees, a 2% rent discount leaves AED 36 in savings after both charges and VAT on the bank fee, assuming full coverage.</p><p>Rent starts from December 2025 to November 2026 · Terms checked 26 December 2026. Apply DLD’s two percentage fees to the same agreed amount, then show a second estimate with VAT on the bank fee. Test four coverage shares at 19 rent percentiles for each of four flat sizes.</p><p>Scenarios using historical new leases. The landlord must offer the option and the bank must approve it. Principal equivalents exclude fees. Final terms and the confirmed payment schedule govern.</p><p>304 rows, 2 supporting tables, CSV, JSON, Parquet, editable vector charts and a Python notebook. Run build.py --check to test the calculations.</p><p><a href=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-monthly-rent-payments/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-monthly-rent-payments\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-monthly-rent-payments\">Research and sources</a></p><p>عند تقسيط إيجار قدره ٩٠ ألف درهم تبلغ الرسوم التقديرية ١٬٧٥٥ درهماً وفق معادلة دائرة الأراضي والأملاك، أو ١٬٨٠٠ درهم مع ضريبة القيمة المضافة على رسم البنك، قبل تسجيل إيجاري.</p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source data from Dubai Land Department · Ejari and Monthly Rent Payment · Emirates NBD. MIT for code, CC BY 4.0 for derived tables. See <a href=\"https://github.com/taza-ae/dubai-monthly-rent-payments/blob/main/NOTICE.md\">reuse terms</a>.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "data journalism",
+    "Dubai rent instalments",
+    "Dubai REST",
+    "Ejari",
+    "Noqodi",
+    "Emirates NBD",
+    "rent calculator"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-monthly-rent-payments",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-monthly-rent-payments/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

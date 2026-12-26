@@ -1,0 +1,52 @@
+[
+  {
+    "name": "data",
+    "path": "data.csv",
+    "rows": 304,
+    "fields": [
+      "size",
+      "percentile",
+      "annual_rent_aed",
+      "covered_pct",
+      "covered_aed",
+      "outside_plan_aed",
+      "bank_fee_aed",
+      "noqodi_fee_aed",
+      "dld_fees_aed",
+      "bank_vat_aed",
+      "fees_with_bank_vat_aed",
+      "annual_total_dld_aed",
+      "annual_total_bank_vat_aed",
+      "principal_6_aed",
+      "principal_12_aed",
+      "parity_rent_aed",
+      "parity_cut_aed"
+    ]
+  },
+  {
+    "name": "capacity",
+    "path": "capacity.csv",
+    "rows": 24,
+    "fields": [
+      "size",
+      "principal_cap_aed",
+      "highest_grid_percentile_within_cap",
+      "next_percentile_above_cap",
+      "median_outside_cap_aed"
+    ]
+  },
+  {
+    "name": "discounts",
+    "path": "discounts.csv",
+    "rows": 80,
+    "fields": [
+      "size",
+      "comparison_rent_aed",
+      "discount_pct",
+      "covered_pct",
+      "new_rent_aed",
+      "fee_aed",
+      "saving_after_fee_aed"
+    ]
+  }
+]

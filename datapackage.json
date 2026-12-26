@@ -1,0 +1,127 @@
+{
+  "name": "dubai-monthly-rent-payments",
+  "title": "Dubai monthly rent payments. What does zero interest cost?",
+  "description": "On AED 90,000 of rent covered in full, Dubai Land Department’s calculator formula gives AED 1,755 in fees. Including the VAT on the bank fee specified by Emirates NBD brings the estimate to AED 1,800, before separate Ejari registration. Scenarios using historical new leases. The landlord must offer the option and the bank must approve it. Principal equivalents exclude fees. Final terms and the confirmed payment schedule govern.",
+  "homepage": "https://github.com/taza-ae/dubai-monthly-rent-payments",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "title": "Taza",
+      "role": "author",
+      "path": "https://taza.ae/"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "CC BY 4.0",
+      "path": "https://github.com/taza-ae/dubai-monthly-rent-payments/blob/main/NOTICE.md"
+    }
+  ],
+  "resources": [
+    {
+      "name": "data",
+      "path": "data.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "size",
+            "type": "string",
+            "description": "Ejari flat size group"
+          },
+          {
+            "name": "percentile",
+            "type": "integer",
+            "description": "Rank within the size distribution, 5 to 95"
+          },
+          {
+            "name": "annual_rent_aed",
+            "type": "integer",
+            "description": "Annualised rent at that percentile, AED"
+          },
+          {
+            "name": "covered_pct",
+            "type": "integer",
+            "description": "Share of rent put on the plan, %"
+          },
+          {
+            "name": "covered_aed",
+            "type": "number",
+            "description": "Rent principal covered, AED"
+          },
+          {
+            "name": "outside_plan_aed",
+            "type": "number",
+            "description": "Remaining rent, AED"
+          },
+          {
+            "name": "bank_fee_aed",
+            "type": "number",
+            "description": "Bank processing fee before VAT, AED"
+          },
+          {
+            "name": "noqodi_fee_aed",
+            "type": "number",
+            "description": "Noqodi charge as displayed by DLD, AED"
+          },
+          {
+            "name": "dld_fees_aed",
+            "type": "number",
+            "description": "Sum of both displayed fees, AED"
+          },
+          {
+            "name": "bank_vat_aed",
+            "type": "number",
+            "description": "5% VAT on the bank fee, AED"
+          },
+          {
+            "name": "fees_with_bank_vat_aed",
+            "type": "number",
+            "description": "Displayed fees plus VAT on bank fee, AED"
+          },
+          {
+            "name": "annual_total_dld_aed",
+            "type": "number",
+            "description": "All rent plus displayed fees and one Ejari registration, AED"
+          },
+          {
+            "name": "annual_total_bank_vat_aed",
+            "type": "number",
+            "description": "All rent plus fees, VAT on bank fee and one Ejari registration, AED"
+          },
+          {
+            "name": "principal_6_aed",
+            "type": "number",
+            "description": "Average monthly principal over six instalments, AED"
+          },
+          {
+            "name": "principal_12_aed",
+            "type": "number",
+            "description": "Average monthly principal over twelve instalments, AED"
+          },
+          {
+            "name": "parity_rent_aed",
+            "type": "number",
+            "description": "Reduced rent matching fee-free comparison at the same coverage share, bank VAT included, AED"
+          },
+          {
+            "name": "parity_cut_aed",
+            "type": "number",
+            "description": "Discount from comparison rent needed for parity, AED"
+          }
+        ]
+      }
+    },
+    {
+      "name": "capacity",
+      "path": "capacity.csv",
+      "format": "csv"
+    },
+    {
+      "name": "discounts",
+      "path": "discounts.csv",
+      "format": "csv"
+    }
+  ]
+}

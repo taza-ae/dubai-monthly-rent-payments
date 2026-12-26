@@ -1,0 +1,12 @@
+[
+  {
+    "file": "inputs/city_rent_percentiles.csv",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-rent-and-salary/bd36de02a71ef9071b0d245d818328623277f1db/data/city_rent_percentiles.csv",
+    "sha256": "f52cb81946c193313f5f161fce71952b78b2464bcf93e9a63d7fb1aed607cd35"
+  },
+  {
+    "file": "inputs/by_year.csv",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-rent-and-salary/bd36de02a71ef9071b0d245d818328623277f1db/data/by_year.csv",
+    "sha256": "6e5a3f3f2d38847341f6512c6b7babee2ff11a1f84bb942a034f9d04d2ca8fe7"
+  }
+]

@@ -1,0 +1,57 @@
+[
+  [
+    "rent",
+    "Comparison annual rent · AED",
+    {
+      "min": 25000,
+      "max": 500000,
+      "step": 1
+    },
+    "90000"
+  ],
+  [
+    "discount",
+    "Discount on plan rent · %",
+    {
+      "min": 0,
+      "max": 10,
+      "step": 0.1
+    },
+    "2"
+  ],
+  [
+    "share",
+    "Rent on plan · %",
+    [
+      "25",
+      "50",
+      "75",
+      "100"
+    ],
+    "100"
+  ],
+  [
+    "months",
+    "Monthly instalments",
+    [
+      "6",
+      "12"
+    ],
+    "12"
+  ],
+  [
+    "basis",
+    "Fee basis",
+    [
+      [
+        "vat",
+        "Include VAT on bank fee"
+      ],
+      [
+        "dld",
+        "DLD calculator"
+      ]
+    ],
+    "vat"
+  ]
+]

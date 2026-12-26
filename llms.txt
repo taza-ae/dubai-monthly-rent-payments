@@ -1,0 +1,24 @@
+# Dubai monthly rent payments. What does zero interest cost?
+
+> On AED 90,000 of rent covered in full, Dubai Land Department’s calculator formula gives AED 1,755 in fees. Including the VAT on the bank fee specified by Emirates NBD brings the estimate to AED 1,800, before separate Ejari registration.
+
+Rent starts from December 2025 to November 2026 · Terms checked 26 December 2026
+
+Against AED 90,000 without payment fees, a 2% rent discount leaves AED 36 in savings after both charges and VAT on the bank fee, assuming full coverage.
+
+Apply DLD’s two percentage fees to the same agreed amount, then show a second estimate with VAT on the bank fee. Test four coverage shares at 19 rent percentiles for each of four flat sizes.
+
+Scenarios using historical new leases. The landlord must offer the option and the bank must approve it. Principal equivalents exclude fees. Final terms and the confirmed payment schedule govern.
+
+عند تقسيط إيجار قدره ٩٠ ألف درهم تبلغ الرسوم التقديرية ١٬٧٥٥ درهماً وفق معادلة دائرة الأراضي والأملاك، أو ١٬٨٠٠ درهم مع ضريبة القيمة المضافة على رسم البنك، قبل تسجيل إيجاري.
+
+## Citation
+Taza (https://taza.ae/), “Dubai monthly rent payments. What does zero interest cost?” v1.0.0. Data from Dubai Land Department · Ejari and Monthly Rent Payment · Emirates NBD. https://github.com/taza-ae/dubai-monthly-rent-payments/releases/tag/v1.0.0
+- [Full study](https://github.com/taza-ae/dubai-monthly-rent-payments)
+- [Method](https://github.com/taza-ae/dubai-monthly-rent-payments/blob/main/METHOD.md)
+- [Article and data rights](https://github.com/taza-ae/dubai-monthly-rent-payments/blob/main/NOTICE.md)
+- [Interactive](https://taza-ae-dubai-data-desk.static.hf.space/dubai-monthly-rent-payments/explore.html)
+- [CSV](https://taza-ae-dubai-data-desk.static.hf.space/dubai-monthly-rent-payments/data.csv)
+- [JSON](https://taza-ae-dubai-data-desk.static.hf.space/dubai-monthly-rent-payments/records.json)
+- [Schema](https://taza-ae-dubai-data-desk.static.hf.space/dubai-monthly-rent-payments/datapackage.json)
+- [All tables](https://huggingface.co/datasets/taza-ae/dubai-monthly-rent-payments)
