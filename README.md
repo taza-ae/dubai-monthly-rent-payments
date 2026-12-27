@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-monthly-rent-payments&utm_content=cover"><img src="cover.jpg" alt="On AED 90,000 of rent covered in full, Dubai Land Department’s calculator formula gives AED 1,755 in fees. Including the VAT on the bank fee specified by Emirates NBD brings the estimate to AED 1,800, before separate Ejari registration." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-monthly-rent-payments/?utm_source=github&utm_medium=referral&utm_campaign=dubai-monthly-rent-payments&utm_content=cover"><img src="cover.jpg" alt="On AED 90,000 of rent covered in full, Dubai Land Department’s calculator formula gives AED 1,755 in fees. Including the VAT on the bank fee specified by Emirates NBD brings the estimate to AED 1,800, before separate Ejari registration." width="100%"></a></p>
 
 # Dubai monthly rent payments. What does zero interest cost?
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669639.svg)](https://doi.org/10.5281/zenodo.25669639) &nbsp; **Rent starts from December 2025 to November 2026 · Terms checked 26 December 2026** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669639.svg)](https://doi.org/10.5281/zenodo.25669639) &nbsp; **Rent starts from December 2025 to November 2026 · Terms checked 26 December 2026** · [Read the study on Taza](https://taza.ae/research/studies/dubai-monthly-rent-payments/) · [Research library](https://taza.ae/research/studies/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-monthly-rent-payments/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-monthly-rent-payments) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
