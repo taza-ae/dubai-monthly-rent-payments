@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669639.svg)](https://doi.org/10.5281/zenodo.25669639) &nbsp; **Rent starts from December 2025 to November 2026 · Terms checked 26 December 2026** · [Read the study on Taza](https://taza.ae/research/studies/dubai-monthly-rent-payments/) · [Research library](https://taza.ae/research/studies/)
 
-**[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-monthly-rent-payments/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-monthly-rent-payments) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
+**[Try the interactive comparison](https://taza.ae/research/desk/dubai-monthly-rent-payments/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-monthly-rent-payments) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
 **A 2% rent discount on a Dubai flat at AED 90,000 sounds like a saving of AED 1,800. Put the reduced rent on the monthly payment plan through Dubai REST and, under the fee calculation that includes VAT on the bank charge, just AED 36 of that saving survives.**
 
@@ -123,10 +123,11 @@ Run `python3 build.py --check` from the extracted folder. [METHOD.md](METHOD.md)
 [Download the story metadata](story.json) for the key result, scope, limitations and attribution. Use the following HTML to publish a chart with a credit and a link to the interactive version.
 
 ```html
-<iframe title="Dubai monthly rent payments. What does zero interest cost?" src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-monthly-rent-payments/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
+<iframe title="Dubai monthly rent payments. What does zero interest cost?" src="https://taza.ae/research/desk/dubai-monthly-rent-payments/embed.html" width="100%" height="720" loading="lazy" referrerpolicy="no-referrer" style="border:0"></iframe>
+<p>Source · <a href="https://taza.ae/research/studies/dubai-monthly-rent-payments/">Taza Research (taza.ae)</a> · Dubai monthly rent payments. What does zero interest cost?<br>Data from Dubai Land Department · Ejari and Monthly Rent Payment · Emirates NBD.</p>
 ```
 
-> Taza (https://taza.ae/), “Dubai monthly rent payments. What does zero interest cost?” v1.0.1. Data from Dubai Land Department · Ejari and Monthly Rent Payment · Emirates NBD. https://doi.org/10.5281/zenodo.25669639
+> [Taza Research (taza.ae)](https://taza.ae/research/studies/dubai-monthly-rent-payments/), “Dubai monthly rent payments. What does zero interest cost?” v1.0.1. Data from Dubai Land Department · Ejari and Monthly Rent Payment · Emirates NBD. https://doi.org/10.5281/zenodo.25669639
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 
